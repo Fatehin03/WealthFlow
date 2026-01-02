@@ -22,7 +22,7 @@
                 <h3 class="text-lg font-semibold mb-4 text-white">Add Transaction</h3>
                 <div class="space-y-4">
                     <input type="text" id="desc" placeholder="Salary, Rent, Groceries..." class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2.5 focus:ring-2 focus:ring-cyan-500 outline-none">
-                    <input type="number" id="amount" placeholder="Amount ($)" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2.5 focus:ring-2 focus:ring-cyan-500 outline-none">
+                    <input type="number" id="amount" placeholder="Amount (tk)" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2.5 focus:ring-2 focus:ring-cyan-500 outline-none">
                     <select id="type" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2.5 outline-none">
                         <option value="income">Income (+)</option>
                         <option value="expense">Expense (-)</option>
@@ -34,7 +34,7 @@
             <div class="md:col-span-2 bg-slate-800/50 border border-slate-700 p-6 rounded-2xl shadow-xl">
                 <div class="flex justify-between items-center mb-4">
                     <h3 class="text-lg font-semibold text-white">Cash Flow Breakdown</h3>
-                    <span id="balanceDisplay" class="text-2xl font-mono font-bold text-cyan-400">$0.00</span>
+                    <span id="balanceDisplay" class="text-2xl font-mono font-bold text-cyan-400">0.00tk</span>
                 </div>
                 <div class="h-64">
                     <canvas id="financeChart"></canvas>
